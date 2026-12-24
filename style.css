@@ -1135,3 +1135,28 @@ span{
   from { transform: scale(0.8); opacity: 0; }
   to { transform: scale(1); opacity: 1; }
 }
+
+
+/* ===== CHRISTMAS THEME ===== */
+.message { color: #ffd766; text-shadow: 0 0 8px rgba(255,60,60,.8); }
+.button { box-shadow: 0 0 6px 1px #ffd766; }
+button:hover { background: #c1121f; }
+.flower__leaf { background-color: #e63946; background-image: linear-gradient(to top, #7a0010, #ff3344); }
+.flower__leaf--4 { background-image: linear-gradient(to top, #a4001a, #ff6b6b); }
+.flower__line { background-image: linear-gradient(to top, transparent 10%, #0b4d24, #2fa84f); }
+.flower__line__leaf { background-image: linear-gradient(to top, rgba(11,77,36,.5), #2fa84f); }
+.flower__light, .flower__light:nth-child(odd) { background-color: #fff; }
+.custom-alert-content { background: #b3121f; border: 3px solid #ffd766; box-shadow: 0 0 20px rgba(255,215,102,.7); }
+.custom-alert-content button { color: #fff; box-shadow: 0 0 10px #ffd766; }
+@keyframes romanticGlow {
+  0%, 100% { box-shadow: 0 0 5px rgba(255,215,102,.5); }
+  50% { box-shadow: 0 0 20px rgba(255,215,102,.95); }
+}
+.snow { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 50; }
+.snow i { position: absolute; top: -20px; color: #fff; font-style: normal; opacity: .8; animation: fall linear infinite; }
+@keyframes fall { to { transform: translate(30px, 105vh) rotate(360deg); } }
+.xmas-lights { position: fixed; top: 0; left: 0; width: 100%; display: flex; justify-content: space-around; border-top: 2px solid #2f6b3a; z-index: 60; pointer-events: none; }
+.xmas-lights i { width: 10px; height: 16px; border-radius: 50%; background: #ff3344; color: #ff3344; box-shadow: 0 0 12px 3px currentColor; animation: blink 1.2s infinite alternate; }
+.xmas-lights i:nth-child(3n+2) { background: #ffd766; color: #ffd766; animation-delay: .4s; }
+.xmas-lights i:nth-child(3n) { background: #35d065; color: #35d065; animation-delay: .8s; }
+@keyframes blink { to { opacity: .3; } }
